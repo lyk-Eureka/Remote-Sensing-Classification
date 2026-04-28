@@ -1,0 +1,13 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略大型数据集文件夹
+EuroSAT_RGB/
+
+# 忽略大型模型权重文件（通常不直接传到代码库，除非通过 LFS）
+result/remote_sensing_model.pth
+
+# 忽略 IDE 配置文件
+.vscode/
+.idea/
